@@ -1866,7 +1866,15 @@
       "category": "player",
       "sounds": [
         {
-          "name": "sounds/presencefootsteps/blocks/step/glass/glass_hard1",
+          "name": "sounds/presencefootsteps/blocks/step/glass/glass_hit1",
+          "volume": 0.76
+        },
+        {
+          "name": "sounds/presencefootsteps/blocks/step/glass/glass_hit2",
+          "volume": 0.76
+        },
+        {
+          "name": "sounds/presencefootsteps/blocks/step/glass/glass_hit3",
           "volume": 0.76
         }
       ]
@@ -2020,7 +2028,15 @@
       "category": "player",
       "sounds": [
         {
-          "name": "sounds/presencefootsteps/blocks/step/glass/glass_hard1",
+          "name": "sounds/presencefootsteps/blocks/step/glass/glass_hit1",
+          "volume": 0.76
+        },
+        {
+          "name": "sounds/presencefootsteps/blocks/step/glass/glass_hit2",
+          "volume": 0.76
+        },
+        {
+          "name": "sounds/presencefootsteps/blocks/step/glass/glass_hit3",
           "volume": 0.76
         }
       ]
@@ -3039,7 +3055,15 @@
       "category": "player",
       "sounds": [
         {
-          "name": "sounds/presencefootsteps/blocks/step/glass/glass_hard1",
+          "name": "sounds/presencefootsteps/blocks/step/glass/glass_hit1",
+          "volume": 0.76
+        },
+        {
+          "name": "sounds/presencefootsteps/blocks/step/glass/glass_hit2",
+          "volume": 0.76
+        },
+        {
+          "name": "sounds/presencefootsteps/blocks/step/glass/glass_hit3",
           "volume": 0.76
         }
       ]
