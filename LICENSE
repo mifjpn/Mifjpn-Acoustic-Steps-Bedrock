@@ -1,4 +1,4 @@
-MIT License
+MIT License (Pack Architecture, Definitions & Phase-Dispersed Remaster)
 
 Copyright (c) 2026 Alpha (mifjpn)
 
@@ -19,3 +19,15 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+-------------------------------------------------------------------------------
+Open Audio Attribution Notices
+-------------------------------------------------------------------------------
+1. Oculus Audio Pack 01 (Meta Open Sound):
+   "Oculus Audio Pack 01" by Oculus VR, LLC
+   (https://github.com/facebookincubator/Meta-open-sound), licensed under CC BY 4.0.
+   One-shot footstep recordings converted to 1ch mono OGG and multi-tier phase-dispersed.
+2. Kenney RPG Audio:
+   Created by Kenney Vleugels (www.kenney.nl), licensed under CC0 1.0 Universal.
+3. Presence Footsteps (MIT-licensed releases prior to v1.15):
+   Copyright (c) Hurricaaane (Ha3), Sollace. Licensed under the MIT License.

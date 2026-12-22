@@ -1,0 +1,7 @@
+*.json text eol=lf
+*.md text eol=lf
+LICENSE text eol=lf
+*.ogg binary
+*.png binary
+*.mcpack binary
+*.zip binary
